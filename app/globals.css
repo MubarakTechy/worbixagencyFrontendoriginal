@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Worbix design tokens — derived from the logo:
+   deep navy field (#030A1D → #0B233B), electric cyan (#08D0F1), white.
+   ------------------------------------------------------------------ */
+:root {
+  --ink: #030a1d;
+  --deep: #071b33;
+  --navy: #0b233b;
+  --steel: #16324f;
+  --cyan: #08d0f1;
+  --cyan-bright: #5cebff;
+  --cyan-deep: #0a8aa6;
+  --white: #f4fbff;
+  --mist: #9db4c9;
+  --paper: #e6f3f8;
+  --paper-ink: #06152a;
+  --line: rgb(244 251 255 / 0.14);
+  --line-strong: rgb(244 251 255 / 0.28);
+  --line-paper: rgb(6 21 42 / 0.16);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 76px;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-deep: var(--deep);
+  --color-navy: var(--navy);
+  --color-steel: var(--steel);
+  --color-cyan: var(--cyan);
+  --color-cyan-bright: var(--cyan-bright);
+  --color-cyan-deep: var(--cyan-deep);
+  --color-bone: var(--white);
+  --color-mist: var(--mist);
+  --color-paper: var(--paper);
+  --color-paper-ink: var(--paper-ink);
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--ink);
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--cyan); color: var(--ink); }
+
+:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.on-paper :focus-visible { outline-color: var(--cyan-deep); }
+
+/* Type scale */
+.display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+.h-xl { font-size: clamp(2.9rem, 8.4vw, 8.25rem); }
+.h-hero { font-size: clamp(2.7rem, 6.3vw, 6.4rem); }
+.h-lg { font-size: clamp(2.4rem, 5.6vw, 5.25rem); }
+.h-md { font-size: clamp(1.9rem, 3.6vw, 3.25rem); line-height: 1; }
+.h-sm { font-size: clamp(1.4rem, 2vw, 1.85rem); line-height: 1.1; letter-spacing: -0.025em; }
+.lede { font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.55; max-width: 38em; }
+.measure { max-width: 62ch; }
+
+/* Layout */
+.wrap { width: min(100% - 2.5rem, 84rem); margin-inline: auto; }
+@media (min-width: 1024px) { .wrap { width: min(100% - 5rem, 84rem); } }
+.section { padding-block: clamp(5rem, 11vw, 10rem); }
+
+/* Eyebrow in the reference's  // label //  idiom — sentence case */
+.slashlabel {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  color: var(--cyan);
+}
+.on-paper .slashlabel { color: var(--cyan-deep); }
+
+/* Marquee */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 38s linear infinite; width: max-content; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* Crossing CTA ribbons */
+@keyframes ribbon-left { to { transform: translateX(-50%); } }
+@keyframes ribbon-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.ribbon-track { width: max-content; animation: ribbon-left 55s linear infinite; will-change: transform; }
+.ribbon-track.is-reverse { animation-name: ribbon-right; animation-duration: 62s; }
+.ribbon-field:hover .ribbon-track,
+.ribbon-field:focus-within .ribbon-track { animation-play-state: paused; }
+
+/* Blueprint grid background */
+.grid-bg {
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at 70% 40%, #000 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000 0%, transparent 70%);
+  opacity: 0.55;
+}
+
+/* Cyan line-art strokes */
+.art-stroke { stroke: currentColor; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+
+/* Scroll strip */
+.snap-strip { scroll-snap-type: x mandatory; scrollbar-width: none; }
+.snap-strip::-webkit-scrollbar { display: none; }
+.snap-strip > * { scroll-snap-align: start; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marquee-track, .ribbon-track { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
