@@ -42,13 +42,13 @@ export default function ServicesPage() {
         <section
           key={s.slug}
           id={s.slug}
-          className={`border-b ${i % 2 ? "on-paper border-line-paper bg-paper text-paper-ink" : "border-line"} section`}
+          className={`border-b ${i % 2 ? " border-line-paper bg-paper text-paper-ink" : "border-line"} section`}
         >
           <div className="wrap grid gap-12 lg:grid-cols-12">
             <div className={`lg:col-span-5 ${i % 2 ? "lg:order-2 lg:col-start-8" : ""}`}>
               <div className="lg:sticky lg:top-28">
                 <h2 className="display h-md">{s.name}</h2>
-                <Photo kind={s.art} alt={`Illustration for ${s.name}`} className={`mt-8 aspect-[4/3] rounded-xl border ${i % 2 ? "!bg-ink border-line-paper" : "border-line-strong"}`} />
+                <Photo kind={s.art} alt={`Illustration for ${s.name}`} className={`mt-8 w-[100%] aspect-[4/3] rounded-xl border ${i % 2 ? "!bg-ink border-line-paper" : "border-line-strong"}`} />
               </div>
             </div>
             <dl className={`lg:col-span-6 ${i % 2 ? "lg:order-1" : "lg:col-start-7"}`}>

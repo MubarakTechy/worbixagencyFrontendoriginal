@@ -26,7 +26,7 @@ export type Service = {
   why: string;
   what: string;
   value: string;
-  art: "construction" | "roofing" | "plumbing" | "hvac" | "electrical" | "renovation" | "landscaping" | "home-improvement";
+  art: "website-design" | "redesign" | "landing-pages" | "optimization" | "social-media" | "digital" | "maintenance" | "home-improvement";
 };
 
 export const services: Service[] = [
@@ -37,7 +37,7 @@ export const services: Service[] = [
     why: "People check a business online before they call. When they can't find a clear page that explains what you do, many will move on to a company that gives them one.",
     what: "We design and build a complete website around your services, your area, and your best work: clear pages, a project gallery, and a simple way to request a quote.",
     value: "A place you can point every referral, Google result, and social profile to, that represents the business properly.",
-    art: "construction",
+    art: "website-design",
   },
   {
     slug: "website-redesign",
@@ -46,7 +46,7 @@ export const services: Service[] = [
     why: "The work you do today is better than the site that represents it. An old layout tells visitors the business might be old too.",
     what: "We keep what works, rebuild what doesn't, and restructure the content so visitors understand your services and see your work quickly.",
     value: "A site that matches the standard of your actual jobs, without starting your business story from zero.",
-    art: "renovation",
+    art: "redesign",
   },
   {
     slug: "landing-pages",
@@ -55,7 +55,7 @@ export const services: Service[] = [
     why: "When a visitor arrives for one thing and has to hunt for it, the interest that brought them there cools off.",
     what: "We build a focused page for one service or one area, with one message, proof of your work, and one clear way to get in touch.",
     value: "A page that gives a specific campaign or referral a direct path to an enquiry.",
-    art: "roofing",
+    art: "landing-pages",
   },
   {
     slug: "website-optimization",
@@ -64,7 +64,7 @@ export const services: Service[] = [
     why: "Small things like slow pages, buried contact details, or unclear buttons quietly cost enquiries.",
     what: "We review how the site loads, reads, and guides visitors, then fix the speed, structure, and calls to action that get in the way.",
     value: "A site that is easier to use and easier to act on, using what you already have.",
-    art: "hvac",
+    art: "optimization",
   },
   {
     slug: "maintenance-support",
@@ -73,7 +73,7 @@ export const services: Service[] = [
     why: "A website that shows last year's work and old contact details works against you.",
     what: "We handle updates, fixes, and new project additions, and we're available when something needs to change.",
     value: "A site that stays current while you stay on the job.",
-    art: "electrical",
+    art: "maintenance",
   },
   {
     slug: "digital-presence",
@@ -82,6 +82,15 @@ export const services: Service[] = [
     why: "Customers often check more than one place. If the details don't line up, trust drops.",
     what: "We bring your business name, services, area, and photos into one consistent presentation across the places customers look.",
     value: "A consistent first impression wherever a customer finds you.",
-    art: "landscaping",
+    art: "digital",
   },
+  {
+    slug: "social-media-ads",
+    name: "Social media advertising",
+    problem: "You want to reach more customers on social media, but you don't know how to do it effectively.",
+    why: "Social media advertising can be complex and time-consuming. Without the right strategy, your ads may not reach the right audience or deliver the desired results.",
+    what: "We create and manage targeted social media ad campaigns that help you reach your ideal customers and drive more business.",
+    value: "Ads that get noticed, engage your audience, and convert leads into customers.",
+    art: "social-media",
+  }
 ];

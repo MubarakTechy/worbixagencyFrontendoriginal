@@ -17,6 +17,7 @@ import { booking } from "./lib/site";
 
 import { heroImages } from "./content/photos";
 import { HeroBackground } from "./components/HeroBackground";
+import Image from "next/image";
 
 
 
@@ -74,7 +75,7 @@ export default function Home() {
           </div>
         </div>
         <Marquee
-          items={["Construction", "Roofing", "Plumbing", "HVAC", "Drywaller or Drywall Installer ",  "Electrical", "Renovation", "Landscaping", "Home improvement"]}
+          items={["Construction", "handymen",  "Inverter, Solar system ",  "Roofing", "Plumbing", "HVAC", "Drywaller or Drywall Installer ",  "Electrical", "Termite Treatment ",  "Renovation", "Landscaping", "Pest Control ", "Home improvement"]}
           className="relative"
         />
       </section>
@@ -110,7 +111,7 @@ export default function Home() {
       {/* WHY IT MATTERS */}
       <section className="on-paper section bg-paper text-paper-ink" aria-labelledby="matters-h">
         <div className="wrap grid gap-10 lg:grid-cols-12">
-          <p className="slashlabel lg:col-span-12">// Why it matters //</p>
+          <p className="slashlabel lg:col-span-12">Why it matters</p>
           <h2 id="matters-h" className="display h-lg lg:col-span-7">
             Your website is often the first place a customer decides whether to trust you.
           </h2>
@@ -164,22 +165,76 @@ export default function Home() {
 
       <RibbonCTA />
 
-      {/* INDUSTRIES */}
-      <section className="section overflow-hidden">
-        <div className="wrap">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <p className="slashlabel">Industries </p>
-              <RevealLines lines={["We know the trades", "you work in."]} className="display h-lg mt-6" />
-              <p className="lede mt-6 text-mist">Every trade has different customers, urgency, and questions. Your website should reflect that.</p>
-            </div>
-            <CTA href="/industries" variant="ghost">All industries</CTA>
-          </div>
-          <div className="mt-14">
-            <IndustryStrip />
-          </div>
+{/* INDUSTRIES */}
+<section className="section overflow-hidden">
+  <div className="wrap">
+    <div className="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <p className="slashlabel">Industries</p>
+
+        <RevealLines
+          lines={["We know the trades", "you work in."]}
+          className="display h-lg mt-6"
+        />
+
+        <p className="lede mt-6 max-w-2xl text-mist">
+          Every trade has different customers, urgency, and questions.
+          Your website should reflect that.
+        </p>
+      </div>
+
+      <CTA href="/industries" variant="ghost">
+        All industries
+      </CTA>
+    </div>
+
+    {/* INDUSTRY PHOTOGRAPH */}
+    <div className="relative mt-14 overflow-hidden rounded-xl border border-line">
+      <div className="relative aspect-[16/9] md:aspect-[2/1]">
+       <div className="absolute inset-0">
+        <img
+          src="/images/hero-3.jpg"
+          alt="Tradespeople working on a home improvement project"
+          className="h-full w-full object-cover"
+        />
+      </div>
+
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"
+          aria-hidden="true"
+        />
+
+        <div className="absolute bottom-0 left-0 max-w-2xl p-5 sm:p-8 md:p-10">
+          <p className="slashlabel text-cyan">
+            Different trades. One digital partner.
+          </p>
+
+          <h3 className="display mt-4 text-2xl text-bone sm:text-3xl md:text-4xl">
+            Your work deserves a website built around what you do.
+          </h3>
         </div>
-      </section>
+      </div>
+    </div>
+
+    {/* INDUSTRY NAMES */}
+    
+
+<div className="relative">
+  <div
+    className="flex gap-5 overflow-x-auto pb-6 snap-x snap-mandatory"
+    style={{ scrollbarWidth: "thin" }}
+  >
+    {/* Keep your existing industry cards here */}
+    <IndustryStrip />
+  </div>
+</div>
+
+
+
+
+  </div>
+</section>
+
 
       {/* WORK */}
       <section className="on-paper section bg-paper text-paper-ink">

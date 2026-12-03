@@ -8,13 +8,22 @@ export type ArtKind =
   | "electrical"
   | "renovation"
   | "landscaping"
-  | "home-improvement";
-
+  | "home-improvement"
+  | "solar-man"
+  | "handy-man"
+  | "pest-control"
+  | "website-design"
+  | "redesign"
+  | "optimization"
+  | "social-media"
+  | "digital"
+  | "maintenance"
+  | "landing-pages";
 /**
  * Line-art elevations in the same thin-stroke language as the Worbix logo.
  * Used wherever a project photograph will eventually sit (see <Photo />).
  */
-const drawings: Record<ArtKind, ReactElement> = {
+const drawings: Partial<Record<ArtKind, ReactElement>> = {
   construction: (
     <>
       <path className="art-stroke" d="M40 260h320M70 260V110h110v150M70 160h110M70 210h110M70 110l55-30 55 30" />
@@ -92,7 +101,7 @@ const drawings: Record<ArtKind, ReactElement> = {
 export function Art({ kind, className = "" }: { kind: ArtKind; className?: string }) {
   return (
     <svg viewBox="0 0 400 300" role="img" aria-label={`Line illustration: ${kind.replace("-", " ")}`} className={className} preserveAspectRatio="xMidYMid meet">
-      {drawings[kind]}
+      {drawings[kind] ?? drawings.construction}
     </svg>
   );
 }

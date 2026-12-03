@@ -6,32 +6,12 @@ export type Industry = {
   problem: string;
   visitorThinks: string[];
   weBuild: string[];
-  art: "construction" | "roofing" | "plumbing" | "hvac" | "electrical" | "renovation" | "landscaping" | "home-improvement";
+  art: "construction" | "roofing" | "plumbing" | "hvac" | "electrical" | "renovation" | "landscaping" | "home-improvement" | "solar-man"  | "handy-man" | "pest-control";
   meta: string;
 };
 
 export const industries: Industry[] = [
-  {
-    slug: "construction-building",
-    name: "Construction & building",
-    short: "Builders and contractors whose projects are large, long, and hard to explain in a quote.",
-    headline: "Your projects are big. Your website should make them easy to trust.",
-    problem:
-      "Construction clients are making a large decision. They want to see that you've completed work like theirs, that you're organised, and that you're a real, established company. A thin website leaves those questions open.",
-    visitorThinks: [
-      "Have they built something like what I need?",
-      "Are they a proper company I can rely on?",
-      "How do I start a conversation about my project?",
-    ],
-    weBuild: [
-      "Project pages that show the scope, the stages, and the finished result",
-      "Clear service pages for residential, commercial, and renovation work",
-      "A project enquiry form that asks for what you need to respond properly",
-      "Company details and credentials presented only where you can back them up",
-    ],
-    art: "construction",
-    meta: "Website design for construction and building companies: project galleries, service pages, and clear enquiry paths that build trust before the first call.",
-  },
+
   {
     slug: "roofing",
     name: "Roofing",
@@ -53,6 +33,49 @@ export const industries: Industry[] = [
     art: "roofing",
     meta: "Website design for roofing contractors: real project galleries, plain-language service pages, and inspection request flows that make it easy to get in touch.",
   },
+  {
+    slug: "solar-inverter-services",
+    name: "Solar & inverter services",
+    short: "Specialists in solar panel installation and inverter maintenance.",
+    headline: "Harness the power of the sun. Your website should shine a light on your expertise.",
+    problem:
+      "Solar and inverter service providers need to convey technical expertise and reliability, but many websites fail to communicate this effectively.",
+    visitorThinks: [
+      "Can they install or repair my solar system?",
+      "Are they certified and experienced?",
+      "What are the costs and benefits?",
+    ],
+    weBuild: [
+      "Detailed service pages explaining installation, maintenance, and repair processes",
+      "Case studies showcasing successful installations",
+      "A FAQ section addressing common customer concerns",
+      "An easy-to-use contact form for consultations and quotes",
+    ],
+    art: "solar-man",
+    meta: "Website design for solar and inverter service providers: detailed service explanations, case studies, and easy contact options.",
+  }, 
+  {
+    slug: "construction-building",
+    name: "Construction & building",
+    short: "Builders and contractors whose projects are large, long, and hard to explain in a quote.",
+    headline: "Your projects are big. Your website should make them easy to trust.",
+    problem:
+      "Construction clients are making a large decision. They want to see that you've completed work like theirs, that you're organised, and that you're a real, established company. A thin website leaves those questions open.",
+    visitorThinks: [
+      "Have they built something like what I need?",
+      "Are they a proper company I can rely on?",
+      "How do I start a conversation about my project?",
+    ],
+    weBuild: [
+      "Project pages that show the scope, the stages, and the finished result",
+      "Clear service pages for residential, commercial, and renovation work",
+      "A project enquiry form that asks for what you need to respond properly",
+      "Company details and credentials presented only where you can back them up",
+    ],
+    art: "construction",
+    meta: "Website design for construction and building companies: project galleries, service pages, and clear enquiry paths that build trust before the first call.",
+  },
+  
   {
     slug: "plumbing",
     name: "Plumbing",
@@ -179,6 +202,52 @@ export const industries: Industry[] = [
     art: "home-improvement",
     meta: "Website design for home improvement contractors: organised service pages, project galleries, and quote requests that help customers describe their job.",
   },
+  {
+    slug: "Handyman-services",
+    name: "Handyman services",
+    short: "Skilled professionals who handle a variety of small jobs around the home.",
+    headline: "A handyman is only as good as the job they do. Your website should reflect that.",
+    problem:
+      "Handyman businesses often have a wide range of services, but their websites can be confusing or lack clear information about what they offer.",
+    visitorThinks: [
+      "Do they do the job I need?",
+      "Are they reliable and professional?",
+      "What's the cost?",
+    ],
+    weBuild: [
+      "A simple, clear services page that explains what you do",
+      "A project gallery showing before and after photos",
+      "A straightforward contact page with a quote request form",
+      "A section highlighting your experience and qualifications",
+    ],
+    art: "handy-man",
+    meta: "Website design for handyman services: clear service descriptions, project galleries, and easy quote requests.",
+  },
+  
+ {
+  slug: "termite-treatment",
+  name: "Termite treatment & pest control",
+  short: "Professional termite inspection, treatment, prevention, and protection services.",
+  headline: "Protect your property from the damage you cannot always see.",
+  problem:
+    "Termite treatment businesses need to build trust and communicate the importance of protecting properties, but many websites fail to explain their treatment methods, expertise, and services clearly.",
+  visitorThinks: [
+    "How serious is my termite problem?",
+    "Can they inspect and treat my property?",
+    "Are their treatments safe and effective?",
+    "How much will termite treatment cost?",
+  ],
+  weBuild: [
+    "Dedicated service pages explaining termite inspection, treatment, and prevention",
+    "Before-and-after project galleries showcasing completed treatments",
+    "Educational content explaining termite warning signs and prevention",
+    "FAQ sections addressing treatment methods, safety, and costs",
+    "Simple enquiry and inspection booking forms",
+  ],
+  art: "pest-control",
+  meta:
+    "Website design for termite treatment and pest control businesses, featuring service explanations, project galleries, educational content, and easy inspection enquiries.",
+},
 ];
 
 export const industryBySlug = (slug: string) => industries.find((i) => i.slug === slug);
