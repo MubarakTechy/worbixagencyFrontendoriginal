@@ -1,5 +1,8 @@
+
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { GoogleAnalytics } from "@next/third-parties/google";
+
 import "./globals.css";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
@@ -12,6 +15,7 @@ const bricolage = localFont({
   weight: "200 800",
   display: "swap",
 });
+
 const instrument = localFont({
   src: "./fonts/instrument.woff2",
   variable: "--font-instrument",
@@ -42,7 +46,14 @@ export const metadata: Metadata = {
     title: "Worbix Agency | Websites for Home Service & Construction Businesses",
     description:
       "Your work speaks for itself. Your website should, too. Websites that build trust and make it easy for customers to reach home service businesses.",
-    images: [{ url: "/brand/worbix-logo.png", width: 1408, height: 768, alt: "Worbix Agency logo" }],
+    images: [
+      {
+        url: "/brand/worbix-logo.png",
+        width: 1408,
+        height: 768,
+        alt: "Worbix Agency logo",
+      },
+    ],
   },
   twitter: { card: "summary_large_image" },
 };
@@ -52,7 +63,9 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${bricolage.variable} ${instrument.variable}`}>
       <body>
@@ -63,10 +76,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           >
             Skip to content
           </a>
+
           <Header />
           <main id="main">{children}</main>
           <Footer />
         </Providers>
+
+        <GoogleAnalytics
+          gaId={process.env.NEXT_PUBLIC_GA_ID!}
+        />
       </body>
     </html>
   );

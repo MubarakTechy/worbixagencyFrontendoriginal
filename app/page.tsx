@@ -65,7 +65,9 @@ export default function Home() {
                 We build websites for home service businesses that turn a weak online presence into a stronger first impression, more trust, and a clearer path to getting in touch.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <CTA href={booking.page}>Let’s talk about your business</CTA>
+                <CTA href="https://wa.me/2347066214165">
+                  Let’s talk about your business
+                </CTA>
                 <CTA href="/services" variant="ghost">Explore what we do</CTA>
               </div>
             </div>
