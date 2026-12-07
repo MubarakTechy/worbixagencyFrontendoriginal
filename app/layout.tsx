@@ -82,8 +82,9 @@ export default function RootLayout({
           <Footer />
         </Providers>
 
-        <GoogleAnalytics
+       <GoogleAnalytics
           gaId={process.env.NEXT_PUBLIC_GA_ID!}
+          debugMode={true}
         />
       </body>
     </html>
