@@ -29,22 +29,21 @@ export function CTA({
 }) {
   const cls = `group inline-flex items-center gap-3 rounded-full py-3.5 pl-6 pr-4 font-display text-[1.02rem] font-medium tracking-tight transition-colors duration-300 ${styles[variant]} ${className}`;
 
-  // Identify WhatsApp links
-  const isWhatsApp = /^(https:\/\/)?(wa\.me|api\.whatsapp\.com)/i.test(href);
+  const isWhatsApp =
+    /^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)/i.test(href);
 
-  // Track WhatsApp clicks in Google Analytics
-      const handleClick = () => {
-      if (isWhatsApp) {
-        sendGAEvent("event", "whatsapp_click", {
-          link_url: href,
-          link_text:
-            typeof children === "string"
-              ? children
-              : "WhatsApp CTA",
-          debug_mode: true,
-        });
-      }
-    };
+  const handleClick = () => {
+    if (!isWhatsApp) return;
+
+    sendGAEvent("event", "whatsapp_click", {
+      link_url: href,
+      link_text:
+        typeof children === "string"
+          ? children
+          : "WhatsApp CTA",
+      debug_mode: true,
+    });
+  };
 
   const inner = (
     <>
