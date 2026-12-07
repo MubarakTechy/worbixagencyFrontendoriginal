@@ -23,11 +23,19 @@ import Image from "next/image";
 
 
 export const metadata: Metadata = {
-  title: { absolute: "Worbix Agency | Websites for Home Service & Construction Businesses" },
+  title: {
+    absolute:
+      "Web Design for Contractors & Home Service Businesses | Worbix Agency",
+  },
+
   description:
-    "Your work speaks for itself. Your website should, too. Worbix builds websites for home service and construction businesses that build trust and make it easy to get in touch.",
-  alternates: { canonical: "/" },
+    "Worbix Agency designs professional websites for roofing, construction, plumbing, HVAC, solar and other home service businesses. Build trust, showcase your work and attract more enquiries.",
+
+  alternates: {
+    canonical: "/",
+  },
 };
+
 
 const problems = [
   "Customers can’t easily find or understand your services online.",

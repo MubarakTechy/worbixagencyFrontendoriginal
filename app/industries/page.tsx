@@ -7,12 +7,26 @@ import { CTABand } from "../components/CTABand";
 import { Rise } from "../components/Reveal";
 import { industries } from "../content/industries";
 
+
 export const metadata: Metadata = {
-  title: "Industries we serve",
+  title: "Industries We Serve | Website Design for Contractors",
+
   description:
-    "Websites for construction, roofing, plumbing, HVAC, electrical, renovation, landscaping, and home improvement businesses, shaped around how each trade’s customers decide.",
-  alternates: { canonical: "/industries" },
+    "Explore professional website design for roofing, construction, plumbing, HVAC, electrical, solar, landscaping and other home service businesses. Worbix creates websites tailored to each trade.",
+
+  alternates: {
+    canonical: "/industries",
+  },
+
+  openGraph: {
+    title: "Industries We Serve | Worbix Agency",
+    description:
+      "Discover website design solutions for contractors, construction companies and home service businesses across multiple industries.",
+    url: "/industries",
+    type: "website",
+  },
 };
+
 
 export default function IndustriesPage() {
   return (

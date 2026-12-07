@@ -1,3 +1,4 @@
+
 export type Industry = {
   slug: string;
   name: string;
@@ -6,248 +7,528 @@ export type Industry = {
   problem: string;
   visitorThinks: string[];
   weBuild: string[];
-  art: "construction" | "roofing" | "plumbing" | "hvac" | "electrical" | "renovation" | "landscaping" | "home-improvement" | "solar-man"  | "handy-man" | "pest-control";
+  art:
+    | "construction"
+    | "roofing"
+    | "plumbing"
+    | "hvac"
+    | "electrical"
+    | "renovation"
+    | "landscaping"
+    | "home-improvement"
+    | "solar-man"
+    | "handy-man"
+    | "pest-control";
   meta: string;
 };
 
 export const industries: Industry[] = [
-
+  
   {
     slug: "roofing",
     name: "Roofing",
-    short: "Roofers whose best work is out of sight, until a customer needs to see it.",
-    headline: "Roofing is a high-trust job. Show the work customers can't see from the ground.",
+    short: "Roofers whose best work is often out of sight until a homeowner needs help.",
+    headline: "Roofing is a high-trust job. Show customers the work they cannot see from the ground.",
     problem:
-      "Homeowners rarely understand roofing, so they look for signals: clear explanations, real job photos, and a business that looks established. If the site doesn't give those, they rely on whoever else does.",
+      "Homeowners want to know that a roofer can handle their type of roof, identify problems and complete the work properly. Clear service information and genuine project photos help them feel confident.",
     visitorThinks: [
-      "Do they do the kind of roof I have?",
-      "Can I see real jobs, not stock photos?",
-      "Will they tell me plainly what's wrong and what it involves?",
+      "Do they work on my type of roof?",
+      "Can I see examples of completed roofing projects?",
+      "Can they inspect my roof and explain the problem?",
     ],
     weBuild: [
-      "Service pages for repairs, replacements, and inspections, explained in plain language",
-      "Before-and-after project galleries using your own photos",
-      "A quote or inspection request flow that works well on a phone",
-      "Pages for the areas you cover, so local customers recognise themselves",
+      "Dedicated pages for roof repairs, replacements and inspections",
+      "Before-and-after galleries using your real project photos",
+      "Clear quote and inspection request forms",
+      "Service-area information for the homeowners you serve",
     ],
     art: "roofing",
-    meta: "Website design for roofing contractors: real project galleries, plain-language service pages, and inspection request flows that make it easy to get in touch.",
+    meta: "Website design for residential roofing contractors, with project galleries, clear service pages and simple inspection request forms.",
+  },
+  {
+    slug: "construction-building",
+    name: "Residential construction",
+    short: "Home builders who need their finished projects to speak for the quality of their work.",
+    headline: "Your projects are substantial. Your website should make them easy to trust.",
+    problem:
+      "Homeowners making a major building decision want to see relevant completed projects, understand your services and know who they will be working with. A thin website can leave important questions unanswered.",
+    visitorThinks: [
+      "Have they completed homes or projects like mine?",
+      "Can I see the quality of their finished work?",
+      "How do I discuss my building plans with them?",
+    ],
+    weBuild: [
+      "Project pages showing the scope and finished results",
+      "Residential construction and building service pages",
+      "A project enquiry form that captures useful details",
+      "Company information and credentials you can verify",
+    ],
+    art: "construction",
+    meta: "Website design for residential construction companies and home builders, featuring project galleries, service information and project enquiry forms.",
+  },
+  {
+    slug: "renovation-remodeling",
+    name: "Home renovation & remodeling",
+    short: "Remodelers helping homeowners picture what their homes could become.",
+    headline: "Renovation is a visual decision. Let your website show what is possible.",
+    problem:
+      "Homeowners choosing a renovation company want to see similar projects, understand the process and picture the result in their own homes. Weak photography and unclear service descriptions make that harder.",
+    visitorThinks: [
+      "Can I see renovations similar to what I have in mind?",
+      "What does the renovation process involve?",
+      "Can they handle the size of my project?",
+    ],
+    weBuild: [
+      "Project galleries for kitchens, bathrooms and home extensions",
+      "Project stories showing the starting point and finished result",
+      "A process page explaining how you work with homeowners",
+      "Enquiry forms that help customers describe their plans",
+    ],
+    art: "renovation",
+    meta: "Website design for home renovation and remodeling companies, with visual project galleries, service pages and project enquiry forms.",
+  },
+  {
+    slug: "plumbing",
+    name: "Plumbing",
+    short: "Residential plumbers who need homeowners to find help without delay.",
+    headline: "When a pipe bursts, nobody wants to search through a confusing website.",
+    problem:
+      "Homeowners need to quickly understand which plumbing problems you handle, whether you cover their area and how to contact you. Your website should make those answers obvious.",
+    visitorThinks: [
+      "Can they fix the plumbing problem I have?",
+      "Do they serve my neighbourhood?",
+      "How quickly can I contact them?",
+    ],
+    weBuild: [
+      "Mobile-friendly layouts with prominent contact options",
+      "Service pages for repairs, installations and maintenance",
+      "Clear service-area information",
+      "Simple forms for non-urgent plumbing enquiries",
+    ],
+    art: "plumbing",
+    meta: "Website design for residential plumbing businesses, with mobile-friendly layouts, clear service pages and easy contact options.",
+  },
+  {
+    slug: "hvac",
+    name: "Heating & cooling (HVAC)",
+    short: "Heating and cooling businesses handling urgent repairs and planned installations.",
+    headline: "Repairs are urgent. New installations are researched. Your website needs to serve both.",
+    problem:
+      "Some homeowners need a quick repair, while others are comparing systems for their homes. A well-organised website helps both groups understand your services and take the next step.",
+    visitorThinks: [
+      "Can they repair my heating or cooling system?",
+      "Do they install the system I am considering?",
+      "Can I arrange regular maintenance?",
+    ],
+    weBuild: [
+      "Separate service paths for repairs and installations",
+      "Pages explaining heating, cooling and maintenance services",
+      "Useful answers to common homeowner questions",
+      "Clear contact and service request options",
+    ],
+    art: "hvac",
+    meta: "Website design for residential HVAC companies, with heating and cooling service pages, repair enquiries and installation information.",
+  },
+  {
+    slug: "electrical-services",
+    name: "Residential electrical services",
+    short: "Electricians whose customers want safe, reliable work in their homes.",
+    headline: "People trust electricians with their homes. Your website should help earn that trust.",
+    problem:
+      "Homeowners want to know that an electrician is qualified, professional and experienced with the work they need. An outdated or unclear website can create unnecessary doubts.",
+    visitorThinks: [
+      "Do they handle the electrical work I need?",
+      "Are they qualified to carry out the work?",
+      "Can I see examples of their previous projects?",
+    ],
+    weBuild: [
+      "Service pages for installations, repairs and inspections",
+      "A clear place to display genuine qualifications and accreditations",
+      "Project photos showing completed residential work",
+      "Simple call-back and service request forms",
+    ],
+    art: "electrical",
+    meta: "Website design for residential electricians, with clear electrical service pages, project photos and straightforward enquiry options.",
   },
   {
     slug: "solar-inverter-services",
     name: "Solar & inverter services",
-    short: "Specialists in solar panel installation and inverter maintenance.",
-    headline: "Harness the power of the sun. Your website should shine a light on your expertise.",
+    short: "Solar installers helping homeowners understand their energy options.",
+    headline: "Make your solar expertise clear before the first consultation.",
     problem:
-      "Solar and inverter service providers need to convey technical expertise and reliability, but many websites fail to communicate this effectively.",
+      "Homeowners considering solar panels, inverters or battery storage need to understand their options. Your website should explain your services and show the quality of your installations.",
     visitorThinks: [
-      "Can they install or repair my solar system?",
-      "Are they certified and experienced?",
-      "What are the costs and benefits?",
+      "Can they install a system for my home?",
+      "Do they work with the equipment I need?",
+      "Can I see examples of completed installations?",
     ],
     weBuild: [
-      "Detailed service pages explaining installation, maintenance, and repair processes",
-      "Case studies showcasing successful installations",
-      "A FAQ section addressing common customer concerns",
-      "An easy-to-use contact form for consultations and quotes",
+      "Dedicated pages for solar, inverters and battery storage",
+      "Installation galleries and residential project case studies",
+      "Explanations of system options and installation processes",
+      "Consultation and quote request forms",
     ],
     art: "solar-man",
-    meta: "Website design for solar and inverter service providers: detailed service explanations, case studies, and easy contact options.",
-  }, 
-  {
-    slug: "construction-building",
-    name: "Construction & building",
-    short: "Builders and contractors whose projects are large, long, and hard to explain in a quote.",
-    headline: "Your projects are big. Your website should make them easy to trust.",
-    problem:
-      "Construction clients are making a large decision. They want to see that you've completed work like theirs, that you're organised, and that you're a real, established company. A thin website leaves those questions open.",
-    visitorThinks: [
-      "Have they built something like what I need?",
-      "Are they a proper company I can rely on?",
-      "How do I start a conversation about my project?",
-    ],
-    weBuild: [
-      "Project pages that show the scope, the stages, and the finished result",
-      "Clear service pages for residential, commercial, and renovation work",
-      "A project enquiry form that asks for what you need to respond properly",
-      "Company details and credentials presented only where you can back them up",
-    ],
-    art: "construction",
-    meta: "Website design for construction and building companies: project galleries, service pages, and clear enquiry paths that build trust before the first call.",
-  },
-  
-  {
-    slug: "plumbing",
-    name: "Plumbing",
-    short: "Plumbers who are often contacted in a hurry, from a phone, with a problem.",
-    headline: "When a pipe bursts, nobody reads a long website. Make the next step obvious.",
-    problem:
-      "Many plumbing customers arrive with a problem that needs attention now. They want to know what you handle, whether you cover their area, and how to reach you in seconds.",
-    visitorThinks: [
-      "Do they handle my kind of problem?",
-      "Do they work in my area?",
-      "How do I reach them right now?",
-    ],
-    weBuild: [
-      "A phone-first layout with contact details that are always one tap away",
-      "Clear lists of what you handle, from routine fixes to larger installs",
-      "Service-area information so people know straight away if you cover them",
-      "A simple request form for jobs that aren't urgent",
-    ],
-    art: "plumbing",
-    meta: "Website design for plumbing businesses: phone-first layouts, clear service lists, and easy contact paths for customers who need help quickly.",
+    meta: "Website design for residential solar and inverter companies, with installation galleries, service explanations and consultation enquiries.",
   },
   {
-    slug: "hvac",
-    name: "HVAC",
-    short: "Heating and cooling companies that sit between urgent repairs and planned installs.",
-    headline: "Repairs are urgent. Installs are researched. Your website has to serve both.",
+    slug: "termite-treatment",
+    name: "Pest control & termite treatment",
+    short: "Property protection businesses helping homeowners prevent and deal with infestations.",
+    headline: "Protect homes from problems homeowners cannot always see.",
     problem:
-      "HVAC customers fall into two groups: those whose system has just failed, and those comparing options for a new one. A single generic page rarely speaks to both.",
+      "Homeowners want to understand the pest problem, the treatment process and what happens after an inspection. Clear information helps establish confidence before they request help.",
     visitorThinks: [
-      "Can they fix this quickly?",
-      "Do they install and service the systems I'm considering?",
-      "Can I ask questions before I commit?",
+      "Can they identify and treat the pest problem?",
+      "Do they handle termite inspections and prevention?",
+      "What should I expect during treatment?",
     ],
     weBuild: [
-      "Separate paths for repair requests and installation enquiries",
-      "Service pages that explain what is involved in plain terms",
-      "Content that answers the questions customers ask before booking",
-      "A maintenance page for customers who want regular servicing",
+      "Service pages for pest control, termite inspection and treatment",
+      "Explanations of treatment and prevention processes",
+      "Educational content addressing common homeowner concerns",
+      "Simple inspection and service enquiry forms",
     ],
-    art: "hvac",
-    meta: "Website design for HVAC companies: separate repair and installation paths, clear service pages, and enquiry forms that help customers take the next step.",
+    art: "pest-control",
+    meta: "Website design for residential pest control and termite treatment companies, with service explanations, educational content and inspection enquiries.",
   },
   {
-    slug: "electrical-services",
-    name: "Electrical services",
-    short: "Electricians whose customers care about safety and want to know who is entering their home.",
-    headline: "People let electricians into their homes. Your website is part of that decision.",
+    slug: "handyman-services",
+    name: "Handyman services",
+    short: "Skilled professionals handling everyday repairs and improvements around the home.",
+    headline: "Show homeowners the jobs you handle and make it easy to request help.",
     problem:
-      "Electrical work is tied to safety, so customers look closely at how professional a business appears. An unclear or outdated website raises doubts that a good reputation could have settled.",
+      "Handyman businesses often offer many different services. Without a clear structure, homeowners may struggle to understand what you do or whether you can handle their particular job.",
     visitorThinks: [
-      "Are they qualified and properly set up?",
-      "Do they do residential, commercial, or both?",
-      "Will they explain the work clearly?",
+      "Can they handle the repair I need?",
+      "Do they take on small jobs as well as larger ones?",
+      "Can I see examples of their work?",
     ],
     weBuild: [
-      "Clear service pages for domestic, commercial, and emergency work",
-      "A place for accreditations and registrations that you actually hold",
-      "Project photos that show tidy, careful work",
-      "Straightforward ways to request a visit or a call back",
+      "Organised service pages covering common home repairs",
+      "Before-and-after project galleries",
+      "Clear information about the jobs you accept",
+      "Simple quote request and contact forms",
     ],
-    art: "electrical",
-    meta: "Website design for electrical contractors: clear service pages, a proper place for your credentials, and simple contact flows that build confidence.",
-  },
-  {
-    slug: "renovation-remodeling",
-    name: "Renovation & remodeling",
-    short: "Remodelers selling a result people have to picture before they commit.",
-    headline: "Renovation is a visual decision. Your website is where the picture gets built.",
-    problem:
-      "Customers choosing a remodeler are imagining their own home changing. Without strong photography and clear project stories, they struggle to picture you doing it.",
-    visitorThinks: [
-      "Can I see homes like mine that they've finished?",
-      "What does working with them actually look like?",
-      "Is this the right size of project for them?",
-    ],
-    weBuild: [
-      "Large, well-laid-out project galleries for kitchens, bathrooms, extensions, and more",
-      "Project stories: the starting point, the work, and the finished result",
-      "A process page that explains what working with you involves",
-      "A project enquiry form that captures what the customer has in mind",
-    ],
-    art: "renovation",
-    meta: "Website design for renovation and remodeling businesses: visual project galleries, project stories, and enquiry flows that help customers picture the result.",
+    art: "handy-man",
+    meta: "Website design for residential handyman businesses, with organised service pages, project galleries and easy quote requests.",
   },
   {
     slug: "landscaping",
     name: "Landscaping",
-    short: "Landscapers and exterior specialists whose results change with the seasons.",
-    headline: "A garden is judged by what it looks like. So is your website.",
+    short: "Landscapers transforming outdoor spaces into places homeowners enjoy.",
+    headline: "Your outdoor projects deserve a website that shows their full potential.",
     problem:
-      "Landscaping is sold on appearance, yet many landscapers' websites carry a handful of small, dark photos. The work looks better in person than it does online.",
+      "Landscaping is a visual service. Homeowners want to see finished gardens, outdoor spaces and examples that match their preferences before contacting a company.",
     visitorThinks: [
-      "Do they design as well as maintain?",
-      "Is their style close to what I want?",
+      "Can they create the kind of outdoor space I want?",
+      "Can I see their previous landscaping projects?",
       "Do they cover my area?",
     ],
     weBuild: [
-      "Image-led galleries that let your finished projects take up the space they deserve",
-      "Service pages for design, installation, and ongoing maintenance",
-      "Seasonal service information that you can update easily",
-      "A simple way to request a site visit or consultation",
+      "Image-led galleries showcasing completed outdoor projects",
+      "Service pages for garden design and landscaping",
+      "Clear information about installation and maintenance",
+      "Consultation and site visit request forms",
     ],
     art: "landscaping",
-    meta: "Website design for landscaping companies: image-led project galleries, clear design and maintenance services, and easy consultation requests.",
+    meta: "Website design for residential landscaping companies, with project galleries, garden service pages and consultation request forms.",
+  },
+  {
+    slug: "lawn-care",
+    name: "Lawn care & garden maintenance",
+    short: "Lawn care professionals helping homeowners keep their outdoor spaces looking their best.",
+    headline: "Make it easy for homeowners to see how you can care for their outdoor space.",
+    problem:
+      "Homeowners comparing lawn care providers want to know which services are available, how often maintenance can be arranged and whether the company serves their area.",
+    visitorThinks: [
+      "Can they maintain a lawn like mine?",
+      "Do they offer regular maintenance?",
+      "Can I arrange a one-off visit?",
+    ],
+    weBuild: [
+      "Pages for lawn mowing, maintenance and garden care",
+      "Service options for recurring and one-off work",
+      "Before-and-after lawn and garden photos",
+      "Easy service request and contact options",
+    ],
+    art: "landscaping",
+    meta: "Website design for residential lawn care and garden maintenance businesses, with service pages, project photos and easy booking enquiries.",
+  },
+  {
+    slug: "cleaning-services",
+    name: "Residential cleaning",
+    short: "Cleaning companies helping homeowners keep their living spaces fresh and organised.",
+    headline: "Show homeowners what a professionally cleaned space can look like.",
+    problem:
+      "People choosing a home cleaning service want to understand what is included, how to arrange a visit and whether the service fits their home and schedule.",
+    visitorThinks: [
+      "What types of cleaning do they offer?",
+      "Can I arrange a one-time or regular clean?",
+      "How do I request a quote?",
+    ],
+    weBuild: [
+      "Service pages for regular, deep and move-in cleaning",
+      "Clear descriptions of what each service includes",
+      "Galleries that demonstrate your attention to detail",
+      "Quote and cleaning enquiry forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential cleaning companies, with clear cleaning service pages, service information and quote request forms.",
+  },
+  {
+    slug: "pressure-washing",
+    name: "Pressure washing",
+    short: "Exterior cleaning professionals restoring driveways, patios and outdoor surfaces.",
+    headline: "Let homeowners see the difference your cleaning work makes.",
+    problem:
+      "Pressure washing is easy to understand when customers can see the results. Strong before-and-after photography and clear service descriptions help homeowners recognise the value of your work.",
+    visitorThinks: [
+      "Can they clean my driveway, patio or exterior walls?",
+      "Can I see the results of previous jobs?",
+      "Do they serve my property location?",
+    ],
+    weBuild: [
+      "Before-and-after galleries of completed cleaning jobs",
+      "Service pages for driveways, patios and exterior surfaces",
+      "Information about residential cleaning services",
+      "Simple quote request forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential pressure washing businesses, with before-and-after galleries, service pages and quote enquiries.",
+  },
+  {
+    slug: "painting-decorating",
+    name: "Painting & decorating",
+    short: "Painters and decorators transforming the look and feel of homes.",
+    headline: "Good finishing deserves to be seen. Put your best work in front of homeowners.",
+    problem:
+      "Homeowners want to see the quality of a painter's finish and understand which interior and exterior services are available. A good project gallery can make that decision easier.",
+    visitorThinks: [
+      "Do they handle interior and exterior painting?",
+      "Can I see the quality of their finishes?",
+      "Can they work on the rooms or property I have?",
+    ],
+    weBuild: [
+      "Separate pages for interior and exterior painting",
+      "Project galleries showing completed rooms and properties",
+      "Information about preparation and finishing services",
+      "Straightforward quote request forms",
+    ],
+    art: "renovation",
+    meta: "Website design for residential painting and decorating contractors, with project galleries, service pages and quote request forms.",
+  },
+  {
+    slug: "flooring",
+    name: "Flooring",
+    short: "Flooring professionals helping homeowners choose and install the right finish.",
+    headline: "Help homeowners picture the finished floor before they choose a contractor.",
+    problem:
+      "Flooring customers often compare materials, styles and installation quality. Your website should show completed work and explain the flooring options you provide.",
+    visitorThinks: [
+      "What flooring types do they install?",
+      "Can I see examples of completed installations?",
+      "Can they help me choose the right flooring?",
+    ],
+    weBuild: [
+      "Pages for the flooring types and installation services you offer",
+      "Project galleries showing different finishes",
+      "Useful information about the installation process",
+      "Consultation and quote request forms",
+    ],
+    art: "renovation",
+    meta: "Website design for residential flooring companies, with flooring service pages, installation galleries and quote enquiries.",
+  },
+  {
+    slug: "gutter-services",
+    name: "Gutter services",
+    short: "Gutter specialists helping homeowners protect their roofs and properties from water damage.",
+    headline: "Show homeowners why well-maintained gutters matter.",
+    problem:
+      "Homeowners may not notice gutter problems until water damage appears. They need to understand the services you provide and how to arrange an inspection or repair.",
+    visitorThinks: [
+      "Can they repair or replace my gutters?",
+      "Do they offer gutter cleaning?",
+      "Can I arrange an inspection?",
+    ],
+    weBuild: [
+      "Service pages for gutter cleaning, repairs and installation",
+      "Photos of completed gutter projects",
+      "Information about common gutter problems",
+      "Easy inspection and quote request forms",
+    ],
+    art: "roofing",
+    meta: "Website design for residential gutter companies, with cleaning, repair and installation service pages and inspection enquiries.",
+  },
+  {
+    slug: "windows-and-doors",
+    name: "Windows & doors",
+    short: "Window and door installers helping homeowners improve comfort, appearance and security.",
+    headline: "Help homeowners see the difference new windows and doors can make.",
+    problem:
+      "Customers want to compare styles, understand installation options and see the quality of previous work before inviting an installer to their home.",
+    visitorThinks: [
+      "Do they install the window or door style I want?",
+      "Can I see examples of their installations?",
+      "Can they provide a quote for my home?",
+    ],
+    weBuild: [
+      "Pages for window and door installation services",
+      "Galleries showing styles and completed projects",
+      "Clear explanations of available options",
+      "Quote request forms for homeowners",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential window and door installation companies, with product and service information, project galleries and quote forms.",
+  },
+  {
+    slug: "fence-installation",
+    name: "Fencing",
+    short: "Fence contractors improving privacy, boundaries and outdoor spaces.",
+    headline: "Show homeowners the fences you can build around their property.",
+    problem:
+      "Homeowners want to compare fence styles, materials and installation quality. Clear service information and real project photos help them decide who to contact.",
+    visitorThinks: [
+      "What fence styles and materials do they install?",
+      "Can I see examples of completed fences?",
+      "Do they cover my property location?",
+    ],
+    weBuild: [
+      "Pages for fence installation and repair services",
+      "Project galleries organised by fence style",
+      "Information about available materials and options",
+      "Straightforward quote request forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential fencing contractors, with fence installation pages, project galleries and quote request forms.",
+  },
+  {
+    slug: "garage-door-services",
+    name: "Garage door services",
+    short: "Garage door professionals installing, repairing and maintaining home garage doors.",
+    headline: "Make it clear who homeowners can call when their garage door stops working.",
+    problem:
+      "Homeowners may need an urgent repair or be planning a new garage door installation. They need clear information about your services and an easy way to reach you.",
+    visitorThinks: [
+      "Can they repair my garage door?",
+      "Do they install new garage doors?",
+      "Can I arrange a service visit?",
+    ],
+    weBuild: [
+      "Pages for garage door repairs, installation and maintenance",
+      "Clear descriptions of the door types you handle",
+      "Prominent contact options for repair enquiries",
+      "Simple service request forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential garage door companies, with repair and installation pages and easy service request options.",
+  },
+  {
+    slug: "tree-services",
+    name: "Tree services",
+    short: "Tree care professionals helping homeowners maintain safe and attractive outdoor spaces.",
+    headline: "Put your tree care services and completed work in clear view.",
+    problem:
+      "Homeowners want to understand which tree services are available, whether their property is covered and how to request an assessment.",
+    visitorThinks: [
+      "Can they handle the tree work I need?",
+      "Do they offer pruning and removal?",
+      "Can I request an assessment?",
+    ],
+    weBuild: [
+      "Service pages for pruning, trimming and tree removal",
+      "Project photos showing completed tree work",
+      "Clear information about residential services",
+      "Assessment and quote request forms",
+    ],
+    art: "landscaping",
+    meta: "Website design for residential tree service companies, with tree care service pages, project photos and assessment enquiries.",
+  },
+  {
+    slug: "pool-services",
+    name: "Pool services",
+    short: "Pool professionals helping homeowners install, maintain and enjoy their swimming pools.",
+    headline: "Show homeowners how you help keep their pools ready to enjoy.",
+    problem:
+      "Pool owners want to know whether you handle installation, repairs or regular maintenance. A clear website helps them find the right service and request help.",
+    visitorThinks: [
+      "Do they install or maintain residential pools?",
+      "Can they repair my pool?",
+      "Do they offer regular pool cleaning?",
+    ],
+    weBuild: [
+      "Pages for pool installation, cleaning and maintenance",
+      "Project galleries showcasing completed pools",
+      "Information about repair and maintenance services",
+      "Consultation and service request forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential pool companies, with pool installation, cleaning and maintenance pages and service enquiries.",
+  },
+  {
+    slug: "appliance-repair",
+    name: "Home appliance repair",
+    short: "Appliance repair professionals helping homeowners get essential household equipment working again.",
+    headline: "When a household appliance breaks down, make the next step simple.",
+    problem:
+      "Homeowners want to know which appliances you repair, which brands you handle and how to arrange a service visit. A confusing website can send them elsewhere.",
+    visitorThinks: [
+      "Do they repair my type of appliance?",
+      "Do they work with my appliance brand?",
+      "Can I arrange a repair visit?",
+    ],
+    weBuild: [
+      "Pages for the household appliances you repair",
+      "Clear information about repair and maintenance services",
+      "Brand and service information where applicable",
+      "Easy repair request and contact forms",
+    ],
+    art: "home-improvement",
+    meta: "Website design for residential appliance repair businesses, with appliance service pages, repair information and easy service requests.",
+  },
+  {
+    slug: "property-maintenance",
+    name: "Home maintenance",
+    short: "Property maintenance professionals helping homeowners keep their homes in good condition.",
+    headline: "Make your range of home maintenance services easy to understand.",
+    problem:
+      "Home maintenance businesses often handle several types of work. Without an organised website, homeowners may not realise that you can help with their particular needs.",
+    visitorThinks: [
+      "What home maintenance jobs do they handle?",
+      "Can I arrange ongoing maintenance?",
+      "Can they help with several jobs around my home?",
+    ],
+    weBuild: [
+      "Organised service pages for the work you provide",
+      "Information about recurring and one-off maintenance",
+      "Project galleries showing completed home repairs",
+      "Simple quote and maintenance request forms",
+    ],
+    art: "handy-man",
+    meta: "Website design for residential property maintenance businesses, with organised service pages, project galleries and maintenance enquiries.",
   },
   {
     slug: "home-improvement",
     name: "Home improvement",
-    short: "Contractors who cover a wide range of jobs and need to explain them without sprawl.",
-    headline: "You do a lot of things well. Your website should keep that organised.",
+    short: "Home improvement contractors bringing different residential services together.",
+    headline: "You do a lot of things well. Your website should keep it organised.",
     problem:
-      "General home improvement businesses offer many services, which makes it easy for a website to feel cluttered or vague. Visitors then can't tell whether you handle their particular job.",
+      "General home improvement businesses offer a range of services, which can make a website feel cluttered or vague. Visitors need to understand what you do and whether you can handle their project.",
     visitorThinks: [
-      "Do they take on jobs like mine, big or small?",
-      "Can I see that they do tidy, reliable work?",
-      "What's the easiest way to ask?",
+      "Do they take on the type of home project I need?",
+      "Can I see examples of their work?",
+      "What is the easiest way to request a quote?",
     ],
     weBuild: [
-      "A clear services structure that groups many jobs without overwhelming the visitor",
+      "A clear services structure that groups different jobs",
       "A project gallery organised by type of work",
-      "Straightforward pages for the jobs people search for most",
-      "A quote request that helps customers describe their job quickly",
+      "Dedicated information for your main services",
+      "Quote request forms that help customers describe their projects",
     ],
     art: "home-improvement",
-    meta: "Website design for home improvement contractors: organised service pages, project galleries, and quote requests that help customers describe their job.",
+    meta: "Website design for residential home improvement contractors, with organised service pages, project galleries and quote request forms.",
   },
-  {
-    slug: "Handyman-services",
-    name: "Handyman services",
-    short: "Skilled professionals who handle a variety of small jobs around the home.",
-    headline: "A handyman is only as good as the job they do. Your website should reflect that.",
-    problem:
-      "Handyman businesses often have a wide range of services, but their websites can be confusing or lack clear information about what they offer.",
-    visitorThinks: [
-      "Do they do the job I need?",
-      "Are they reliable and professional?",
-      "What's the cost?",
-    ],
-    weBuild: [
-      "A simple, clear services page that explains what you do",
-      "A project gallery showing before and after photos",
-      "A straightforward contact page with a quote request form",
-      "A section highlighting your experience and qualifications",
-    ],
-    art: "handy-man",
-    meta: "Website design for handyman services: clear service descriptions, project galleries, and easy quote requests.",
-  },
-  
- {
-  slug: "termite-treatment",
-  name: "Termite treatment & pest control",
-  short: "Professional termite inspection, treatment, prevention, and protection services.",
-  headline: "Protect your property from the damage you cannot always see.",
-  problem:
-    "Termite treatment businesses need to build trust and communicate the importance of protecting properties, but many websites fail to explain their treatment methods, expertise, and services clearly.",
-  visitorThinks: [
-    "How serious is my termite problem?",
-    "Can they inspect and treat my property?",
-    "Are their treatments safe and effective?",
-    "How much will termite treatment cost?",
-  ],
-  weBuild: [
-    "Dedicated service pages explaining termite inspection, treatment, and prevention",
-    "Before-and-after project galleries showcasing completed treatments",
-    "Educational content explaining termite warning signs and prevention",
-    "FAQ sections addressing treatment methods, safety, and costs",
-    "Simple enquiry and inspection booking forms",
-  ],
-  art: "pest-control",
-  meta:
-    "Website design for termite treatment and pest control businesses, featuring service explanations, project galleries, educational content, and easy inspection enquiries.",
-},
 ];
 
-export const industryBySlug = (slug: string) => industries.find((i) => i.slug === slug);
+export const industryBySlug = (slug: string) =>
+  industries.find((industry) => industry.slug === slug);

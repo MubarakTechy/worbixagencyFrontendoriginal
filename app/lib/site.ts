@@ -5,7 +5,7 @@ const RAW_BOOKING = process.env.NEXT_PUBLIC_BOOKING_URL ?? "";
 
 export const site = {
   name: "Worbix Agency",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://worbix.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://worbixagency.com.ng").replace(/\/$/, ""),
   email: "worbixagency@gmail.com",
   locationLabel: "Working with clients remotely",
   social: {

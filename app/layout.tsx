@@ -25,38 +25,47 @@ const instrument = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+
   title: {
-    default: "Worbix Agency | Websites for Home Service & Construction Businesses",
+    default: "Worbix Agency | Web Design for Contractors & Home Service Businesses",
     template: "%s | Worbix Agency",
   },
+
   description:
-    "Worbix builds websites for home service and construction businesses that build trust, show off your work, and make it easy for customers to get in touch.",
+    "Worbix Agency creates professional websites for contractors and home service businesses, helping them showcase their work, build trust and generate more enquiries.",
+
   keywords: [
-    "website design for contractors",
+    "web design for contractors",
+    "contractor website design",
     "construction website design",
     "roofing website design",
-    "plumber website design",
+    "plumbing website design",
     "HVAC website design",
-    "home service web design agency",
+    "solar company website design",
+    "home service web design",
   ],
-  alternates: { canonical: "/" },
+
   openGraph: {
     type: "website",
     siteName: "Worbix Agency",
-    title: "Worbix Agency | Websites for Home Service & Construction Businesses",
+    title: "Worbix Agency | Web Design for Contractors & Home Service Businesses",
     description:
-      "Your work speaks for itself. Your website should, too. Websites that build trust and make it easy for customers to reach home service businesses.",
+      "Professional websites for construction and home service businesses. Showcase your work, build trust and attract more customers.",
     images: [
       {
         url: "/brand/worbix-logo.png",
         width: 1408,
         height: 768,
-        alt: "Worbix Agency logo",
+        alt: "Worbix Agency",
       },
     ],
   },
-  twitter: { card: "summary_large_image" },
+
+  twitter: {
+    card: "summary_large_image",
+  },
 };
+
 
 export const viewport: Viewport = {
   themeColor: "#030a1d",
