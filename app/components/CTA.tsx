@@ -4,7 +4,16 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { ReactNode } from "react";
-import { sendGAEvent } from "@next/third-parties/google";
+
+declare global {
+  interface Window {
+    gtag?: (
+      command: string,
+      eventName: string,
+      parameters?: Record<string, string | boolean>
+    ) => void;
+  }
+}
 
 type Variant = "primary" | "ghost" | "dark";
 
@@ -29,13 +38,12 @@ export function CTA({
 }) {
   const cls = `group inline-flex items-center gap-3 rounded-full py-3.5 pl-6 pr-4 font-display text-[1.02rem] font-medium tracking-tight transition-colors duration-300 ${styles[variant]} ${className}`;
 
-  const isWhatsApp =
-    /^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)/i.test(href);
+  const isWhatsApp = /^(https?:\/\/)?(wa\.me|api\.whatsapp\.com)/i.test(href);
 
   const handleClick = () => {
-    if (!isWhatsApp) return;
+    if (!isWhatsApp || !window.gtag) return;
 
-    sendGAEvent("event", "whatsapp_click", {
+    window.gtag("event", "whatsapp_click", {
       link_url: href,
       link_text:
         typeof children === "string"
