@@ -33,15 +33,18 @@ export function CTA({
   const isWhatsApp = /^(https:\/\/)?(wa\.me|api\.whatsapp\.com)/i.test(href);
 
   // Track WhatsApp clicks in Google Analytics
-  const handleClick = () => {
-    if (isWhatsApp) {
-      sendGAEvent("event", "whatsapp_click", {
-        link_url: href,
-        link_text:
-          typeof children === "string" ? children : "WhatsApp CTA",
-      });
-    }
-  };
+      const handleClick = () => {
+      if (isWhatsApp) {
+        sendGAEvent("event", "whatsapp_click", {
+          link_url: href,
+          link_text:
+            typeof children === "string"
+              ? children
+              : "WhatsApp CTA",
+          debug_mode: true,
+        });
+      }
+    };
 
   const inner = (
     <>
