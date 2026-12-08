@@ -20,15 +20,21 @@ export type Industry = {
     | "handy-man"
     | "pest-control";
   meta: string;
+
+  // SEO fields
+  primaryKeyword?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoHeading?: string;
 };
 
 export const industries: Industry[] = [
-  
   {
     slug: "roofing",
     name: "Roofing",
     short: "Roofers whose best work is often out of sight until a homeowner needs help.",
-    headline: "Roofing is a high-trust job. Show customers the work they cannot see from the ground.",
+    headline:
+      "Roofing is a high-trust job. Show customers the work they cannot see from the ground.",
     problem:
       "Homeowners want to know that a roofer can handle their type of roof, identify problems and complete the work properly. Clear service information and genuine project photos help them feel confident.",
     visitorThinks: [
@@ -43,13 +49,23 @@ export const industries: Industry[] = [
       "Service-area information for the homeowners you serve",
     ],
     art: "roofing",
-    meta: "Website design for residential roofing contractors, with project galleries, clear service pages and simple inspection request forms.",
+    meta:
+      "Website design for residential roofing contractors, with project galleries, clear service pages and simple inspection request forms.",
+
+    primaryKeyword: "Roofing Website Design",
+    seoTitle: "Roofing Website Design for Contractors | Worbix",
+    seoDescription:
+      "Professional roofing website design for residential roofing contractors. Showcase your projects, explain your services and help homeowners request estimates.",
+    seoHeading: "Website Design for Roofing Contractors",
   },
+
   {
     slug: "construction-building",
     name: "Residential construction",
-    short: "Home builders who need their finished projects to speak for the quality of their work.",
-    headline: "Your projects are substantial. Your website should make them easy to trust.",
+    short:
+      "Home builders who need their finished projects to speak for the quality of their work.",
+    headline:
+      "Your projects are substantial. Your website should make them easy to trust.",
     problem:
       "Homeowners making a major building decision want to see relevant completed projects, understand your services and know who they will be working with. A thin website can leave important questions unanswered.",
     visitorThinks: [
@@ -64,13 +80,23 @@ export const industries: Industry[] = [
       "Company information and credentials you can verify",
     ],
     art: "construction",
-    meta: "Website design for residential construction companies and home builders, featuring project galleries, service information and project enquiry forms.",
+    meta:
+      "Website design for residential construction companies and home builders, featuring project galleries, service information and project enquiry forms.",
+
+    primaryKeyword: "Construction Website Design",
+    seoTitle: "Construction Website Design for Home Builders | Worbix",
+    seoDescription:
+      "Website design for residential construction companies and home builders. Showcase completed projects, explain your services and generate project enquiries.",
+    seoHeading: "Website Design for Residential Construction Companies",
   },
+
   {
     slug: "renovation-remodeling",
     name: "Home renovation & remodeling",
-    short: "Remodelers helping homeowners picture what their homes could become.",
-    headline: "Renovation is a visual decision. Let your website show what is possible.",
+    short:
+      "Remodelers helping homeowners picture what their homes could become.",
+    headline:
+      "Renovation is a visual decision. Let your website show what is possible.",
     problem:
       "Homeowners choosing a renovation company want to see similar projects, understand the process and picture the result in their own homes. Weak photography and unclear service descriptions make that harder.",
     visitorThinks: [
@@ -85,13 +111,23 @@ export const industries: Industry[] = [
       "Enquiry forms that help customers describe their plans",
     ],
     art: "renovation",
-    meta: "Website design for home renovation and remodeling companies, with visual project galleries, service pages and project enquiry forms.",
+    meta:
+      "Website design for home renovation and remodeling companies, with visual project galleries, service pages and project enquiry forms.",
+
+    primaryKeyword: "Remodeling Website Design",
+    seoTitle: "Remodeling Website Design for Contractors | Worbix",
+    seoDescription:
+      "Professional website design for home remodeling and renovation contractors. Showcase kitchen, bathroom and home renovation projects and attract enquiries.",
+    seoHeading: "Website Design for Remodeling Contractors",
   },
+
   {
     slug: "plumbing",
     name: "Plumbing",
-    short: "Residential plumbers who need homeowners to find help without delay.",
-    headline: "When a pipe bursts, nobody wants to search through a confusing website.",
+    short:
+      "Residential plumbers who need homeowners to find help without delay.",
+    headline:
+      "When a pipe bursts, nobody wants to search through a confusing website.",
     problem:
       "Homeowners need to quickly understand which plumbing problems you handle, whether you cover their area and how to contact you. Your website should make those answers obvious.",
     visitorThinks: [
@@ -106,13 +142,23 @@ export const industries: Industry[] = [
       "Simple forms for non-urgent plumbing enquiries",
     ],
     art: "plumbing",
-    meta: "Website design for residential plumbing businesses, with mobile-friendly layouts, clear service pages and easy contact options.",
+    meta:
+      "Website design for residential plumbing businesses, with mobile-friendly layouts, clear service pages and easy contact options.",
+
+    primaryKeyword: "Plumber Website Design",
+    seoTitle: "Plumber Website Design for Plumbing Businesses | Worbix",
+    seoDescription:
+      "Website design for residential plumbing businesses. Highlight plumbing repairs, installations and emergency services while making it easy for homeowners to contact you.",
+    seoHeading: "Website Design for Plumbing Businesses",
   },
+
   {
     slug: "hvac",
     name: "Heating & cooling (HVAC)",
-    short: "Heating and cooling businesses handling urgent repairs and planned installations.",
-    headline: "Repairs are urgent. New installations are researched. Your website needs to serve both.",
+    short:
+      "Heating and cooling businesses handling urgent repairs and planned installations.",
+    headline:
+      "Repairs are urgent. New installations are researched. Your website needs to serve both.",
     problem:
       "Some homeowners need a quick repair, while others are comparing systems for their homes. A well-organised website helps both groups understand your services and take the next step.",
     visitorThinks: [
@@ -127,13 +173,23 @@ export const industries: Industry[] = [
       "Clear contact and service request options",
     ],
     art: "hvac",
-    meta: "Website design for residential HVAC companies, with heating and cooling service pages, repair enquiries and installation information.",
+    meta:
+      "Website design for residential HVAC companies, with heating and cooling service pages, repair enquiries and installation information.",
+
+    primaryKeyword: "HVAC Website Design",
+    seoTitle: "HVAC Website Design for Heating & Cooling Companies | Worbix",
+    seoDescription:
+      "Professional HVAC website design for residential heating and cooling companies. Showcase repair, installation and maintenance services and generate enquiries.",
+    seoHeading: "Website Design for HVAC Companies",
   },
+
   {
     slug: "electrical-services",
     name: "Residential electrical services",
-    short: "Electricians whose customers want safe, reliable work in their homes.",
-    headline: "People trust electricians with their homes. Your website should help earn that trust.",
+    short:
+      "Electricians whose customers want safe, reliable work in their homes.",
+    headline:
+      "People trust electricians with their homes. Your website should help earn that trust.",
     problem:
       "Homeowners want to know that an electrician is qualified, professional and experienced with the work they need. An outdated or unclear website can create unnecessary doubts.",
     visitorThinks: [
@@ -148,13 +204,23 @@ export const industries: Industry[] = [
       "Simple call-back and service request forms",
     ],
     art: "electrical",
-    meta: "Website design for residential electricians, with clear electrical service pages, project photos and straightforward enquiry options.",
+    meta:
+      "Website design for residential electricians, with clear electrical service pages, project photos and straightforward enquiry options.",
+
+    primaryKeyword: "Electrician Website Design",
+    seoTitle: "Electrician Website Design for Electrical Contractors | Worbix",
+    seoDescription:
+      "Website design for residential electricians and electrical contractors. Showcase your services, completed projects and qualifications while generating enquiries.",
+    seoHeading: "Website Design for Residential Electricians",
   },
+
   {
     slug: "solar-inverter-services",
     name: "Solar & inverter services",
-    short: "Solar installers helping homeowners understand their energy options.",
-    headline: "Make your solar expertise clear before the first consultation.",
+    short:
+      "Solar installers helping homeowners understand their energy options.",
+    headline:
+      "Make your solar expertise clear before the first consultation.",
     problem:
       "Homeowners considering solar panels, inverters or battery storage need to understand their options. Your website should explain your services and show the quality of your installations.",
     visitorThinks: [
@@ -169,13 +235,23 @@ export const industries: Industry[] = [
       "Consultation and quote request forms",
     ],
     art: "solar-man",
-    meta: "Website design for residential solar and inverter companies, with installation galleries, service explanations and consultation enquiries.",
+    meta:
+      "Website design for residential solar and inverter companies, with installation galleries, service explanations and consultation enquiries.",
+
+    primaryKeyword: "Solar Company Website Design",
+    seoTitle: "Solar Company Website Design for Installers | Worbix",
+    seoDescription:
+      "Website design for residential solar installation companies. Showcase solar panels, inverters and battery storage solutions and generate installation enquiries.",
+    seoHeading: "Website Design for Solar Installation Companies",
   },
+
   {
     slug: "termite-treatment",
     name: "Pest control & termite treatment",
-    short: "Property protection businesses helping homeowners prevent and deal with infestations.",
-    headline: "Protect homes from problems homeowners cannot always see.",
+    short:
+      "Property protection businesses helping homeowners prevent and deal with infestations.",
+    headline:
+      "Protect homes from problems homeowners cannot always see.",
     problem:
       "Homeowners want to understand the pest problem, the treatment process and what happens after an inspection. Clear information helps establish confidence before they request help.",
     visitorThinks: [
@@ -190,13 +266,23 @@ export const industries: Industry[] = [
       "Simple inspection and service enquiry forms",
     ],
     art: "pest-control",
-    meta: "Website design for residential pest control and termite treatment companies, with service explanations, educational content and inspection enquiries.",
+    meta:
+      "Website design for residential pest control and termite treatment companies, with service explanations, educational content and inspection enquiries.",
+
+    primaryKeyword: "Pest Control Website Design",
+    seoTitle: "Pest Control Website Design for Contractors | Worbix",
+    seoDescription:
+      "Website design for residential pest control and termite treatment companies. Explain your services, showcase your expertise and generate inspection enquiries.",
+    seoHeading: "Website Design for Pest Control Companies",
   },
+
   {
     slug: "handyman-services",
     name: "Handyman services",
-    short: "Skilled professionals handling everyday repairs and improvements around the home.",
-    headline: "Show homeowners the jobs you handle and make it easy to request help.",
+    short:
+      "Skilled professionals handling everyday repairs and improvements around the home.",
+    headline:
+      "Show homeowners the jobs you handle and make it easy to request help.",
     problem:
       "Handyman businesses often offer many different services. Without a clear structure, homeowners may struggle to understand what you do or whether you can handle their particular job.",
     visitorThinks: [
@@ -211,13 +297,23 @@ export const industries: Industry[] = [
       "Simple quote request and contact forms",
     ],
     art: "handy-man",
-    meta: "Website design for residential handyman businesses, with organised service pages, project galleries and easy quote requests.",
+    meta:
+      "Website design for residential handyman businesses, with organised service pages, project galleries and easy quote requests.",
+
+    primaryKeyword: "Handyman Website Design",
+    seoTitle: "Handyman Website Design for Home Repair Businesses | Worbix",
+    seoDescription:
+      "Professional website design for residential handyman businesses. Showcase home repairs, maintenance services and completed projects while making quote requests easy.",
+    seoHeading: "Website Design for Handyman Businesses",
   },
+
   {
     slug: "landscaping",
     name: "Landscaping",
-    short: "Landscapers transforming outdoor spaces into places homeowners enjoy.",
-    headline: "Your outdoor projects deserve a website that shows their full potential.",
+    short:
+      "Landscapers transforming outdoor spaces into places homeowners enjoy.",
+    headline:
+      "Your outdoor projects deserve a website that shows their full potential.",
     problem:
       "Landscaping is a visual service. Homeowners want to see finished gardens, outdoor spaces and examples that match their preferences before contacting a company.",
     visitorThinks: [
@@ -232,13 +328,17 @@ export const industries: Industry[] = [
       "Consultation and site visit request forms",
     ],
     art: "landscaping",
-    meta: "Website design for residential landscaping companies, with project galleries, garden service pages and consultation request forms.",
+    meta:
+      "Website design for residential landscaping companies, with project galleries, garden service pages and consultation request forms.",
   },
+
   {
     slug: "lawn-care",
     name: "Lawn care & garden maintenance",
-    short: "Lawn care professionals helping homeowners keep their outdoor spaces looking their best.",
-    headline: "Make it easy for homeowners to see how you can care for their outdoor space.",
+    short:
+      "Lawn care professionals helping homeowners keep their outdoor spaces looking their best.",
+    headline:
+      "Make it easy for homeowners to see how you can care for their outdoor space.",
     problem:
       "Homeowners comparing lawn care providers want to know which services are available, how often maintenance can be arranged and whether the company serves their area.",
     visitorThinks: [
@@ -253,13 +353,17 @@ export const industries: Industry[] = [
       "Easy service request and contact options",
     ],
     art: "landscaping",
-    meta: "Website design for residential lawn care and garden maintenance businesses, with service pages, project photos and easy booking enquiries.",
+    meta:
+      "Website design for residential lawn care and garden maintenance businesses, with service pages, project photos and easy booking enquiries.",
   },
+
   {
     slug: "cleaning-services",
     name: "Residential cleaning",
-    short: "Cleaning companies helping homeowners keep their living spaces fresh and organised.",
-    headline: "Show homeowners what a professionally cleaned space can look like.",
+    short:
+      "Cleaning companies helping homeowners keep their living spaces fresh and organised.",
+    headline:
+      "Show homeowners what a professionally cleaned space can look like.",
     problem:
       "People choosing a home cleaning service want to understand what is included, how to arrange a visit and whether the service fits their home and schedule.",
     visitorThinks: [
@@ -274,13 +378,17 @@ export const industries: Industry[] = [
       "Quote and cleaning enquiry forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential cleaning companies, with clear cleaning service pages, service information and quote request forms.",
+    meta:
+      "Website design for residential cleaning companies, with clear cleaning service pages, service information and quote request forms.",
   },
+
   {
     slug: "pressure-washing",
     name: "Pressure washing",
-    short: "Exterior cleaning professionals restoring driveways, patios and outdoor surfaces.",
-    headline: "Let homeowners see the difference your cleaning work makes.",
+    short:
+      "Exterior cleaning professionals restoring driveways, patios and outdoor surfaces.",
+    headline:
+      "Let homeowners see the difference your cleaning work makes.",
     problem:
       "Pressure washing is easy to understand when customers can see the results. Strong before-and-after photography and clear service descriptions help homeowners recognise the value of your work.",
     visitorThinks: [
@@ -295,13 +403,17 @@ export const industries: Industry[] = [
       "Simple quote request forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential pressure washing businesses, with before-and-after galleries, service pages and quote enquiries.",
+    meta:
+      "Website design for residential pressure washing businesses, with before-and-after galleries, service pages and quote enquiries.",
   },
+
   {
     slug: "painting-decorating",
     name: "Painting & decorating",
-    short: "Painters and decorators transforming the look and feel of homes.",
-    headline: "Good finishing deserves to be seen. Put your best work in front of homeowners.",
+    short:
+      "Painters and decorators transforming the look and feel of homes.",
+    headline:
+      "Good finishing deserves to be seen. Put your best work in front of homeowners.",
     problem:
       "Homeowners want to see the quality of a painter's finish and understand which interior and exterior services are available. A good project gallery can make that decision easier.",
     visitorThinks: [
@@ -316,13 +428,17 @@ export const industries: Industry[] = [
       "Straightforward quote request forms",
     ],
     art: "renovation",
-    meta: "Website design for residential painting and decorating contractors, with project galleries, service pages and quote request forms.",
+    meta:
+      "Website design for residential painting and decorating contractors, with project galleries, service pages and quote request forms.",
   },
+
   {
     slug: "flooring",
     name: "Flooring",
-    short: "Flooring professionals helping homeowners choose and install the right finish.",
-    headline: "Help homeowners picture the finished floor before they choose a contractor.",
+    short:
+      "Flooring professionals helping homeowners choose and install the right finish.",
+    headline:
+      "Help homeowners picture the finished floor before they choose a contractor.",
     problem:
       "Flooring customers often compare materials, styles and installation quality. Your website should show completed work and explain the flooring options you provide.",
     visitorThinks: [
@@ -337,13 +453,17 @@ export const industries: Industry[] = [
       "Consultation and quote request forms",
     ],
     art: "renovation",
-    meta: "Website design for residential flooring companies, with flooring service pages, installation galleries and quote enquiries.",
+    meta:
+      "Website design for residential flooring companies, with flooring service pages, installation galleries and quote enquiries.",
   },
+
   {
     slug: "gutter-services",
     name: "Gutter services",
-    short: "Gutter specialists helping homeowners protect their roofs and properties from water damage.",
-    headline: "Show homeowners why well-maintained gutters matter.",
+    short:
+      "Gutter specialists helping homeowners protect their roofs and properties from water damage.",
+    headline:
+      "Show homeowners why well-maintained gutters matter.",
     problem:
       "Homeowners may not notice gutter problems until water damage appears. They need to understand the services you provide and how to arrange an inspection or repair.",
     visitorThinks: [
@@ -358,13 +478,17 @@ export const industries: Industry[] = [
       "Easy inspection and quote request forms",
     ],
     art: "roofing",
-    meta: "Website design for residential gutter companies, with cleaning, repair and installation service pages and inspection enquiries.",
+    meta:
+      "Website design for residential gutter companies, with cleaning, repair and installation service pages and inspection enquiries.",
   },
+
   {
     slug: "windows-and-doors",
     name: "Windows & doors",
-    short: "Window and door installers helping homeowners improve comfort, appearance and security.",
-    headline: "Help homeowners see the difference new windows and doors can make.",
+    short:
+      "Window and door installers helping homeowners improve comfort, appearance and security.",
+    headline:
+      "Help homeowners see the difference new windows and doors can make.",
     problem:
       "Customers want to compare styles, understand installation options and see the quality of previous work before inviting an installer to their home.",
     visitorThinks: [
@@ -379,13 +503,17 @@ export const industries: Industry[] = [
       "Quote request forms for homeowners",
     ],
     art: "home-improvement",
-    meta: "Website design for residential window and door installation companies, with product and service information, project galleries and quote forms.",
+    meta:
+      "Website design for residential window and door installation companies, with product and service information, project galleries and quote forms.",
   },
+
   {
     slug: "fence-installation",
     name: "Fencing",
-    short: "Fence contractors improving privacy, boundaries and outdoor spaces.",
-    headline: "Show homeowners the fences you can build around their property.",
+    short:
+      "Fence contractors improving privacy, boundaries and outdoor spaces.",
+    headline:
+      "Show homeowners the fences you can build around their property.",
     problem:
       "Homeowners want to compare fence styles, materials and installation quality. Clear service information and real project photos help them decide who to contact.",
     visitorThinks: [
@@ -400,13 +528,17 @@ export const industries: Industry[] = [
       "Straightforward quote request forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential fencing contractors, with fence installation pages, project galleries and quote request forms.",
+    meta:
+      "Website design for residential fencing contractors, with fence installation pages, project galleries and quote request forms.",
   },
+
   {
     slug: "garage-door-services",
     name: "Garage door services",
-    short: "Garage door professionals installing, repairing and maintaining home garage doors.",
-    headline: "Make it clear who homeowners can call when their garage door stops working.",
+    short:
+      "Garage door professionals installing, repairing and maintaining home garage doors.",
+    headline:
+      "Make it clear who homeowners can call when their garage door stops working.",
     problem:
       "Homeowners may need an urgent repair or be planning a new garage door installation. They need clear information about your services and an easy way to reach you.",
     visitorThinks: [
@@ -421,13 +553,17 @@ export const industries: Industry[] = [
       "Simple service request forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential garage door companies, with repair and installation pages and easy service request options.",
+    meta:
+      "Website design for residential garage door companies, with repair and installation pages and easy service request options.",
   },
+
   {
     slug: "tree-services",
     name: "Tree services",
-    short: "Tree care professionals helping homeowners maintain safe and attractive outdoor spaces.",
-    headline: "Put your tree care services and completed work in clear view.",
+    short:
+      "Tree care professionals helping homeowners maintain safe and attractive outdoor spaces.",
+    headline:
+      "Put your tree care services and completed work in clear view.",
     problem:
       "Homeowners want to understand which tree services are available, whether their property is covered and how to request an assessment.",
     visitorThinks: [
@@ -442,13 +578,17 @@ export const industries: Industry[] = [
       "Assessment and quote request forms",
     ],
     art: "landscaping",
-    meta: "Website design for residential tree service companies, with tree care service pages, project photos and assessment enquiries.",
+    meta:
+      "Website design for residential tree service companies, with tree care service pages, project photos and assessment enquiries.",
   },
+
   {
     slug: "pool-services",
     name: "Pool services",
-    short: "Pool professionals helping homeowners install, maintain and enjoy their swimming pools.",
-    headline: "Show homeowners how you help keep their pools ready to enjoy.",
+    short:
+      "Pool professionals helping homeowners install, maintain and enjoy their swimming pools.",
+    headline:
+      "Show homeowners how you help keep their pools ready to enjoy.",
     problem:
       "Pool owners want to know whether you handle installation, repairs or regular maintenance. A clear website helps them find the right service and request help.",
     visitorThinks: [
@@ -463,13 +603,17 @@ export const industries: Industry[] = [
       "Consultation and service request forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential pool companies, with pool installation, cleaning and maintenance pages and service enquiries.",
+    meta:
+      "Website design for residential pool companies, with pool installation, cleaning and maintenance pages and service enquiries.",
   },
+
   {
     slug: "appliance-repair",
     name: "Home appliance repair",
-    short: "Appliance repair professionals helping homeowners get essential household equipment working again.",
-    headline: "When a household appliance breaks down, make the next step simple.",
+    short:
+      "Appliance repair professionals helping homeowners get essential household equipment working again.",
+    headline:
+      "When a household appliance breaks down, make the next step simple.",
     problem:
       "Homeowners want to know which appliances you repair, which brands you handle and how to arrange a service visit. A confusing website can send them elsewhere.",
     visitorThinks: [
@@ -484,13 +628,17 @@ export const industries: Industry[] = [
       "Easy repair request and contact forms",
     ],
     art: "home-improvement",
-    meta: "Website design for residential appliance repair businesses, with appliance service pages, repair information and easy service requests.",
+    meta:
+      "Website design for residential appliance repair businesses, with appliance service pages, repair information and easy service requests.",
   },
+
   {
     slug: "property-maintenance",
     name: "Home maintenance",
-    short: "Property maintenance professionals helping homeowners keep their homes in good condition.",
-    headline: "Make your range of home maintenance services easy to understand.",
+    short:
+      "Property maintenance professionals helping homeowners keep their homes in good condition.",
+    headline:
+      "Make your range of home maintenance services easy to understand.",
     problem:
       "Home maintenance businesses often handle several types of work. Without an organised website, homeowners may not realise that you can help with their particular needs.",
     visitorThinks: [
@@ -505,13 +653,17 @@ export const industries: Industry[] = [
       "Simple quote and maintenance request forms",
     ],
     art: "handy-man",
-    meta: "Website design for residential property maintenance businesses, with organised service pages, project galleries and maintenance enquiries.",
+    meta:
+      "Website design for residential property maintenance businesses, with organised service pages, project galleries and maintenance enquiries.",
   },
+
   {
     slug: "home-improvement",
     name: "Home improvement",
-    short: "Home improvement contractors bringing different residential services together.",
-    headline: "You do a lot of things well. Your website should keep it organised.",
+    short:
+      "Home improvement contractors bringing different residential services together.",
+    headline:
+      "You do a lot of things well. Your website should keep it organised.",
     problem:
       "General home improvement businesses offer a range of services, which can make a website feel cluttered or vague. Visitors need to understand what you do and whether you can handle their project.",
     visitorThinks: [
@@ -526,7 +678,8 @@ export const industries: Industry[] = [
       "Quote request forms that help customers describe their projects",
     ],
     art: "home-improvement",
-    meta: "Website design for residential home improvement contractors, with organised service pages, project galleries and quote request forms.",
+    meta:
+      "Website design for residential home improvement contractors, with organised service pages, project galleries and quote request forms.",
   },
 ];
 

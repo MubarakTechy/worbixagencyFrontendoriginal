@@ -19,14 +19,43 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const ind = industryBySlug(slug);
+
   if (!ind) return {};
+
+  const title =
+    ind.seoTitle || `${ind.name} Website Design | Worbix Agency`;
+
+  const description = ind.seoDescription || ind.meta;
+
   return {
-    title: `${ind.name} website design`,
-    description: ind.meta,
-    alternates: { canonical: `/industries/${ind.slug}` },
-    openGraph: { title: `${ind.name} website design | Worbix Agency`, description: ind.meta },
+    title,
+    description,
+    alternates: {
+      canonical: `/industries/${ind.slug}`,
+    },
+    openGraph: {
+      type: "website",
+      siteName: "Worbix Agency",
+      title,
+      description,
+      url: `/industries/${ind.slug}`,
+      images: [
+        {
+          url: "/brand/worbix-logo.png",
+          width: 1408,
+          height: 768,
+          alt: "Worbix Agency",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+    },
   };
 }
+
 
 export default async function IndustryPage({ params }: Props) {
   const { slug } = await params;
@@ -36,8 +65,12 @@ export default async function IndustryPage({ params }: Props) {
 
   return (
     <>
-      <PageHero size="lg" label={ind.name} lines={ind.headline.split(/(?<=[.,])\s/).length > 1 ? ind.headline.split(/(?<=[.,])\s/) : [ind.headline]} intro={ind.problem} />
-
+      <PageHero
+        size="lg"
+        label={ind.name}
+        lines={[ind.seoHeading || ind.headline]}
+        intro={`${ind.headline} ${ind.problem}`}
+      />
       <section className="section">
         <div className="wrap grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
