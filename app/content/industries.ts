@@ -18,7 +18,21 @@ export type Industry = {
     | "home-improvement"
     | "solar-man"
     | "handy-man"
-    | "pest-control";
+    | "pest-control"
+    | "lawn-care"  
+    |  "cleaning-services"
+    | "pressure-washing"
+    | "painting-decorating"
+    | "flooring"
+    | "gutter-services"
+    | "windows-and-doors"
+    | "fence-installation"
+    |"garage-door-services"
+    | "tree-services"
+    | "appliance-repair"
+    | "pool-services"
+        | "property-maintenance"
+    ;
   meta: string;
 
   // SEO fields
@@ -352,7 +366,7 @@ export const industries: Industry[] = [
       "Before-and-after lawn and garden photos",
       "Easy service request and contact options",
     ],
-    art: "landscaping",
+    art: "lawn-care",
     meta:
       "Website design for residential lawn care and garden maintenance businesses, with service pages, project photos and easy booking enquiries.",
   },
@@ -377,7 +391,7 @@ export const industries: Industry[] = [
       "Galleries that demonstrate your attention to detail",
       "Quote and cleaning enquiry forms",
     ],
-    art: "home-improvement",
+    art: "cleaning-services",
     meta:
       "Website design for residential cleaning companies, with clear cleaning service pages, service information and quote request forms.",
   },
@@ -402,7 +416,7 @@ export const industries: Industry[] = [
       "Information about residential cleaning services",
       "Simple quote request forms",
     ],
-    art: "home-improvement",
+    art: "pressure-washing",
     meta:
       "Website design for residential pressure washing businesses, with before-and-after galleries, service pages and quote enquiries.",
   },
@@ -427,7 +441,7 @@ export const industries: Industry[] = [
       "Information about preparation and finishing services",
       "Straightforward quote request forms",
     ],
-    art: "renovation",
+    art: "painting-decorating",
     meta:
       "Website design for residential painting and decorating contractors, with project galleries, service pages and quote request forms.",
   },
@@ -452,7 +466,7 @@ export const industries: Industry[] = [
       "Useful information about the installation process",
       "Consultation and quote request forms",
     ],
-    art: "renovation",
+    art: "flooring",
     meta:
       "Website design for residential flooring companies, with flooring service pages, installation galleries and quote enquiries.",
   },
@@ -477,7 +491,7 @@ export const industries: Industry[] = [
       "Information about common gutter problems",
       "Easy inspection and quote request forms",
     ],
-    art: "roofing",
+    art: "gutter-services",
     meta:
       "Website design for residential gutter companies, with cleaning, repair and installation service pages and inspection enquiries.",
   },
@@ -502,7 +516,7 @@ export const industries: Industry[] = [
       "Clear explanations of available options",
       "Quote request forms for homeowners",
     ],
-    art: "home-improvement",
+    art: "windows-and-doors",
     meta:
       "Website design for residential window and door installation companies, with product and service information, project galleries and quote forms.",
   },
@@ -527,7 +541,7 @@ export const industries: Industry[] = [
       "Information about available materials and options",
       "Straightforward quote request forms",
     ],
-    art: "home-improvement",
+    art: "fence-installation",
     meta:
       "Website design for residential fencing contractors, with fence installation pages, project galleries and quote request forms.",
   },
@@ -552,7 +566,7 @@ export const industries: Industry[] = [
       "Prominent contact options for repair enquiries",
       "Simple service request forms",
     ],
-    art: "home-improvement",
+    art: "garage-door-services",
     meta:
       "Website design for residential garage door companies, with repair and installation pages and easy service request options.",
   },
@@ -577,7 +591,7 @@ export const industries: Industry[] = [
       "Clear information about residential services",
       "Assessment and quote request forms",
     ],
-    art: "landscaping",
+    art: "tree-services",
     meta:
       "Website design for residential tree service companies, with tree care service pages, project photos and assessment enquiries.",
   },
@@ -602,7 +616,7 @@ export const industries: Industry[] = [
       "Information about repair and maintenance services",
       "Consultation and service request forms",
     ],
-    art: "home-improvement",
+    art: "pool-services",
     meta:
       "Website design for residential pool companies, with pool installation, cleaning and maintenance pages and service enquiries.",
   },
@@ -627,7 +641,7 @@ export const industries: Industry[] = [
       "Brand and service information where applicable",
       "Easy repair request and contact forms",
     ],
-    art: "home-improvement",
+    art: "appliance-repair",
     meta:
       "Website design for residential appliance repair businesses, with appliance service pages, repair information and easy service requests.",
   },
@@ -652,7 +666,7 @@ export const industries: Industry[] = [
       "Project galleries showing completed home repairs",
       "Simple quote and maintenance request forms",
     ],
-    art: "handy-man",
+    art: "property-maintenance",
     meta:
       "Website design for residential property maintenance businesses, with organised service pages, project galleries and maintenance enquiries.",
   },

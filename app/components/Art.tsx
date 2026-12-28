@@ -18,7 +18,22 @@ export type ArtKind =
   | "social-media"
   | "digital"
   | "maintenance"
-  | "landing-pages";
+  | "landing-pages"
+  | "lawn-care"  
+  |  "cleaning-services"
+  | "pressure-washing"
+  | "painting-decorating"
+  | "flooring"
+  | "gutter-services"
+  | "windows-and-doors"
+  | "fence-installation"
+  | "garage-door-services"
+  | "tree-services"
+      | "appliance-repair"
+    | "pool-services"
+    | "property-maintenance"
+  
+  ;
 /**
  * Line-art elevations in the same thin-stroke language as the Worbix logo.
  * Used wherever a project photograph will eventually sit (see <Photo />).
