@@ -24,6 +24,7 @@ export const site = {
  * Until a real https URL is set, /book-a-call shows an honest
  * "calendar not connected yet" state with an email fallback.
  */
+
 export const booking = {
   url: RAW_BOOKING,
   isConfigured: /^https:\/\//.test(RAW_BOOKING) && !RAW_BOOKING.includes("YOUR_BOOKING_LINK_HERE"),

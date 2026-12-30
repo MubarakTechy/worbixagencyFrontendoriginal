@@ -69,8 +69,12 @@ export default function Home() {
               <p className="lede text-bone/85">
                 You deliver quality work. But when people find your business online, does your website give them a reason to choose you?
               </p>
-              <p className="mt-4 text-mist">
-                We build websites for home service businesses that turn a weak online presence into a stronger first impression, more trust, and a clearer path to getting in touch.
+             <p className="mt-4 text-mist">
+                From HVAC and plumbing to roofing, solar and
+                construction, we create websites that help
+                residential service businesses present their
+                work clearly and make it easier for customers
+                to get in touch.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <CTA href="https://wa.me/2347066214165">
@@ -188,8 +192,11 @@ export default function Home() {
         />
 
         <p className="lede mt-6 max-w-2xl text-mist">
-          Every trade has different customers, urgency, and questions.
-          Your website should reflect that.
+          We design websites for HVAC, plumbing, roofing,
+          solar, electrical and other residential service
+          businesses. Each website is built around the
+          services you offer and the customers you want
+          to reach.
         </p>
       </div>
 
@@ -202,11 +209,13 @@ export default function Home() {
     <div className="relative mt-14 overflow-hidden rounded-xl border border-line">
       <div className="relative aspect-[16/9] md:aspect-[2/1]">
        <div className="absolute inset-0">
-        <img
-          src="/images/hero-3.jpg"
-          alt="Tradespeople working on a home improvement project"
-          className="h-full w-full object-cover"
-        />
+           <Image
+            src="/images/hero-3.jpg"
+            alt="Home service professionals completing a residential improvement project"
+            fill
+            sizes="(max-width: 768px) 100vw, 1200px"
+            className="object-cover"
+          />
       </div>
 
         <div

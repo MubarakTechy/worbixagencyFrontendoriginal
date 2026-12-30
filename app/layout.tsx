@@ -26,46 +26,68 @@ const instrument = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
 
+  applicationName: site.name,
+
   title: {
-    default: "Worbix Agency | Web Design for Contractors & Home Service Businesses",
+    default: "Home Service Website Design Agency | Worbix Agency",
     template: "%s | Worbix Agency",
   },
 
   description:
-    "Worbix Agency creates professional websites for contractors and home service businesses, helping them showcase their work, build trust and generate more enquiries.",
+    "Worbix Agency designs modern websites for HVAC, plumbing, roofing, solar and other home service businesses. Showcase your projects, build trust and attract more customers online.",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 
   keywords: [
-    "web design for contractors",
+    "home service website design",
+    "website design for contractors",
     "contractor website design",
-    "construction website design",
-    "roofing website design",
-    "plumbing website design",
     "HVAC website design",
+    "plumbing website design",
+    "roofing website design",
     "solar company website design",
-    "home service web design",
+    "construction website design",
+    "electrical contractor website design",
+    "home improvement website design",
+    "residential service website design",
   ],
 
   openGraph: {
     type: "website",
-    siteName: "Worbix Agency",
-    title: "Worbix Agency | Web Design for Contractors & Home Service Businesses",
+    locale: "en_US",
+    siteName: site.name,
+    title: "Home Service Website Design Agency | Worbix Agency",
     description:
-      "Professional websites for construction and home service businesses. Showcase your work, build trust and attract more customers.",
+      "Modern websites for HVAC, plumbing, roofing, solar and other home service businesses. Showcase your work, build trust and attract more customers.",
+    url: site.url,
     images: [
       {
-        url: "/brand/worbix-logo.png",
+        url: "/app/images/logo.png",
         width: 1408,
         height: 768,
-        alt: "Worbix Agency",
+        alt: "Worbix Agency - Website Design for Home Service Businesses",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
+    title: "Home Service Website Design Agency | Worbix Agency",
+    description:
+      "Modern websites for contractors and home service businesses. Showcase your work, build trust and attract more customers online.",
+    images: ["/app/images/logo.png"],
   },
 };
-
 
 export const viewport: Viewport = {
   themeColor: "#030a1d",
@@ -91,10 +113,9 @@ export default function RootLayout({
           <Footer />
         </Providers>
 
-       <GoogleAnalytics
-          gaId={process.env.NEXT_PUBLIC_GA_ID!}
-          debugMode={true}
-        />
+        {process.env.NEXT_PUBLIC_GA_ID && (
+          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
+        )}
       </body>
     </html>
   );
