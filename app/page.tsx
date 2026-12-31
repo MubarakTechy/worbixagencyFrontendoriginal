@@ -85,8 +85,9 @@ export default function Home() {
             </div>
           </div>
           <div className="relative hidden self-end lg:col-span-4 lg:block">
-            {heroImages.length === 0 && <HeroArt className="h-auto w-full text-cyan" />}
-          </div>
+{heroImages.length === 0 && (
+  <HeroArt className="h-auto w-full text-cyan" />
+)}          </div>
         </div>
         <Marquee
           items={["Construction", "handymen",  "Inverter, Solar system ",  "Roofing", "Plumbing", "HVAC", "Drywaller or Drywall Installer ",  "Electrical", "Termite Treatment ",  "Renovation", "Landscaping", "Pest Control ", "Home improvement"]}
